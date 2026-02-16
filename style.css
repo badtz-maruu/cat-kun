@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE 1 */
+.page1 {
+    background-image: url("./cat-eyes.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    color: white;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 10px black;
+}
+
+/* Buttons layout */
+.buttons {
+    position: relative;
+    display: inline-block;
+}
+
+/* Smooth styled buttons */
+button {
+    padding: 14px 35px;
+    font-size: 18px;
+    border-radius: 12px;   /* curved rectangle */
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+}
+
+#noBtn {
+    background-color: #ff4d6d;
+    color: white;
+    
+}
+
+/* PAGE 2 */
+.page2 {
+    background-image: url("./nyan-bg.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.final-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.cats {
+    width: 250px;
+    margin-top: 20px;
+}
+
+/* Balloon animation */
+.balloon {
+    position: absolute;
+    bottom: -120px;
+    width: 60px;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
